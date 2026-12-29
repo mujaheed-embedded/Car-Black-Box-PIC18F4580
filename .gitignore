@@ -1,0 +1,10 @@
+build/
+dist/
+debug/
+*.hex
+*.elf
+*.map
+*.o
+*.d
+*.p1
+*.pre
